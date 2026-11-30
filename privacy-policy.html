@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — NoteCam by Pinku Lab</title>
+  <link rel="icon" type="image/png" href="./pinku-lab-logo.png">
+  <style>
+    :root {
+      --bg: #faf0e5;
+      --card-bg: #fffbf5;
+      --teal: #00877f;
+      --teal-dark: #005b58;
+      --text: #1a2a29;
+      --muted: #5a6d6c;
+      --border: #e3d5c5;
+      --shadow: 0 4px 16px rgba(180, 150, 120, 0.2);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1c1b;
+        --card-bg: #152726;
+        --teal: #00c3b8;
+        --teal-dark: #5cf0dd;
+        --text: #f0f7f6;
+        --muted: #9ab3b1;
+        --border: #223c3a;
+        --shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 36px 28px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--teal);
+      box-shadow: 0 0 20px rgba(0, 195, 184, 0.35);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--teal-dark);
+      margin-bottom: 6px;
+    }
+    .tagline {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 12px;
+    }
+    .meta-badge {
+      display: inline-block;
+      font-size: 12px;
+      background: rgba(0, 135, 127, 0.1);
+      color: var(--teal);
+      padding: 4px 12px;
+      border-radius: 99px;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--teal-dark);
+      margin-top: 28px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--teal-dark); }
+    .alert-box {
+      background: rgba(0, 195, 184, 0.08);
+      border-left: 4px solid var(--teal);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+    .developer-card {
+      background: rgba(0, 0, 0, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-top: 24px;
+    }
+    a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="./pinku-lab-logo.png" alt="Pinku Lab Logo" class="logo">
+      <h1>NoteCam by Pinku Lab</h1>
+      <p class="tagline">IDEAS &rarr; APPS &rarr; REALITY</p>
+      <span class="meta-badge">Privacy Policy &bull; Google Play Compliant</span>
+    </header>
+
+    <div class="alert-box">
+      <strong>Offline-First Privacy Guarantee:</strong> NoteCam is engineered with an on-device architecture. All captured photos, videos, notes, templates, and GPS coordinates remain strictly on your device with zero unauthorized external transmission.
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>This Privacy Policy explains how <strong>NoteCam</strong>, developed by <strong>Pinku Lab</strong> and designed by <strong>Pinku Nayak</strong>, handles data and permissions on Android devices. We are committed to complete transparency and user data protection in full accordance with the <strong>Google Play Developer Policy</strong>.</p>
+
+    <h2>2. Information Processed On-Device Only</h2>
+    <ul>
+      <li><strong>Camera &amp; Media:</strong> Used exclusively to preview and capture photos, videos, and document scans with customizable text and GPS stamps. All media files are stored locally in the application's isolated sandbox or in user-selected folders via Android Storage Access Framework (SAF).</li>
+      <li><strong>Geographic Location (GPS &amp; Telemetry):</strong> Used solely when enabled to calculate GNSS latitude, longitude, elevation, compass heading, and fix accuracy for photo/video stamps and PDF reports. A prominent in-app disclosure is displayed before requesting location access. Location is processed strictly in memory during active use and is never tracked in the background.</li>
+      <li><strong>Microphone (Voice Notes &amp; Video Audio):</strong> Accessed solely during user-initiated video recording or hands-free voice-to-text note dictation. Never accessed or monitored in the background.</li>
+      <li><strong>Biometric &amp; PIN Vault:</strong> Optional device biometric unlock (<code>USE_BIOMETRIC</code>) is verified exclusively by Android's hardware Keystore/BiometricPrompt APIs; NoteCam never reads or stores biometric templates.</li>
+      <li><strong>Notes &amp; Project Workspaces:</strong> Stored locally inside an isolated on-device SQLite Room database for offline search, grouping, and A4 PDF/ZIP/KML export.</li>
+    </ul>
+
+    <h2>3. 100% Ad-Free, Zero Trackers &amp; Zero Advertising ID</h2>
+    <div class="alert-box">
+      <p><strong>Zero Ads &amp; Zero Network Architecture:</strong> NoteCam declares <strong>no <code>INTERNET</code> permission</strong> in its Android manifest, displays <strong>zero commercial advertisements</strong>, bundles <strong>zero third-party analytics or tracking SDKs</strong>, and <strong>never collects, accesses, or uses Google Advertising ID (AAID)</strong>.</p>
+      <p>Your personal notes, captured photos, recorded videos, client project records, and GPS coordinates remain 100% on your device and can never be transmitted to remote servers by the app.</p>
+    </div>
+
+    <h2>4. Data Retention and Deletion</h2>
+    <p>Because all data resides strictly on your local device, you maintain complete ownership and control:</p>
+    <ul>
+      <li>Deleting a photo, project, or template inside NoteCam immediately deletes it from local storage.</li>
+      <li>Uninstalling the app or clearing app storage in Android Settings (<em>Settings &gt; Apps &gt; NoteCam &gt; Storage &gt; Clear Storage</em>) permanently purges all local databases and media.</li>
+    </ul>
+
+    <h2>5. Security, Verification &amp; External Sharing</h2>
+    <p>NoteCam implements cryptographic SHA-256 tamper-evident verification QR stamps for captured media and path sanitization during ZIP backup/restore. When you manually choose Share or Export (PDF/ZIP/KML), standard Android <code>Intent</code> / <code>FileProvider</code> transfers files only to the app you select.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>NoteCam operates completely offline without user accounts or server storage and does not knowingly collect personal information from children under 13.</p>
+
+    <h2>7. Developer Identity &amp; Inquiries</h2>
+    <div class="developer-card">
+      <p><strong>App Development &amp; Publisher:</strong> Pinku Lab</p>
+      <p><strong>UI/UX Design &amp; Founder:</strong> Pinku Nayak</p>
+      <p><strong>Official Support Contact:</strong> <a href="mailto:pinkunayak01@gmail.com">pinkunayak01@gmail.com</a></p>
+      <p><strong>Motto:</strong> Ideas &rarr; Apps &rarr; Reality</p>
+    </div>
+
+    <footer class="footer">
+      <p>&copy; 2026 Pinku Lab (Pinku Nayak). All rights reserved.</p>
+      <p>Effective &bull; November 30, 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
